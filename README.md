@@ -5,6 +5,13 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
+As verified on 6 December 2026, the current signed download is
+[Management 0.7.0/code 8](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.7.0).
+The repository metadata snapshot now matches that immutable release. Android
+0.7.1/code 9 source corrections have passed local regression checks, but its APK
+awaits recovery of the original Windows signing setup after migration to Linux.
+No 0.7.1 binary release or replacement signing key has been published.
+
 Download APKs only from this repository's GitHub Releases page. Each release
 includes:
 

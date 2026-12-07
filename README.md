@@ -5,12 +5,20 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-As verified on 6 December 2026, the current signed download is
-[Management 0.7.0/code 8](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.7.0).
-The repository metadata snapshot now matches that immutable release. Android
-0.7.1/code 9 source corrections have passed local regression checks, but its APK
-awaits recovery of the original Windows signing setup after migration to Linux.
-No 0.7.1 binary release or replacement signing key has been published.
+The 6 December 2026 testing release is
+[Management 0.7.1/code 9](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.7.1).
+The repository metadata snapshot matches its immutable APK. This starts a new
+direct signing identity after the old Windows key was lost. All existing
+installations contain test data only, as confirmed by the owner.
+
+**Direct versions 0.7.0 and older require a fresh install.** Export any test
+records you want to keep, uninstall the old test app, then install this APK.
+Uninstalling deletes local app data. Android intentionally rejects an in-place
+update signed by the new key. Switching from the Play test build also requires
+a fresh install. See [installation reset](docs/installation-reset.md).
+
+This is a direct testing release, not a Google Play or production rollout.
+The separate Play upload-key reset still needs owner submission and approval.
 
 Download APKs only from this repository's GitHub Releases page. Each release
 includes:
@@ -27,6 +35,9 @@ silent updates.
 Before installing an APK manually, compare its SHA-256 checksum with the value
 in `tillflow-management-update.json`. Android also requires every update to be
 signed with the same certificate as the installed app.
+
+The direct certificate SHA-256 for code 9 onward is
+`21DD295230E56B1EE79157196C3BA311783EBE4F3F092563E354F53238664685`.
 
 Release tags and their assets are immutable. If a build needs to change, it is
 published under a new version instead of replacing an existing asset.

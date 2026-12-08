@@ -5,11 +5,16 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-The 6 December 2026 testing release is
-[Management 0.7.1/code 9](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.7.1).
-The repository metadata snapshot matches its immutable APK. This starts a new
-direct signing identity after the old Windows key was lost. All existing
-installations contain test data only, as confirmed by the owner.
+The 8 December 2026 direct release is
+[Management 0.8.0/code 10](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.8.0).
+The repository metadata snapshot matches its immutable APK. Management now uses
+stock-first Home / Products / More navigation, prominent receiving/count/search
+actions and quantity-first product rows. It retains the direct signing identity
+introduced in 0.7.1 after the old Windows key was lost.
+
+**Direct 0.7.1 installs update in place.** Install the newer signed APK or use the
+in-app update check; do not uninstall or clear app data for this update. Existing
+records remain on the device. Export regular backups.
 
 **Direct versions 0.7.0 and older require a fresh install.** Export any test
 records you want to keep, uninstall the old test app, then install this APK.
@@ -17,7 +22,7 @@ Uninstalling deletes local app data. Android intentionally rejects an in-place
 update signed by the new key. Switching from the Play test build also requires
 a fresh install. See [installation reset](docs/installation-reset.md).
 
-This is a direct testing release, not a Google Play or production rollout.
+This publishes to the direct in-app update channel, not Google Play.
 The separate Play upload-key reset still needs owner submission and approval.
 
 Download APKs only from this repository's GitHub Releases page. Each release

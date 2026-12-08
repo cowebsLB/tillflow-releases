@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.8.0] - 2026-12-08
+
+- Published stock-first Management 0.8.0/code10 to the existing direct update channel under immutable tag v0.8.0. Snapshot metadata records the verified APK size/hash.
+- Home prioritizes receiving, counting and product search; Products emphasizes quantities; More retains purchasing/finance/settings. Real local records and existing review/transaction boundaries remain.
+- Same direct certificate as 0.7.1/code9 permits in-place update. Versions through 0.7.0 still follow the documented legacy reset. Google Play upload-key registration remains separate and pending.
+- No runtime cache or data schema exists in this binary-only repository; no cache-version bump applies.
+
 ## [0.7.1] - 2026-12-06
 
 Management 0.7.1/code 9 direct testing publication after the owner confirmed all existing data is synthetic/test data.

@@ -12,3 +12,7 @@ After this reset, future direct upgrades must retain the new signing key and inc
 On an old Android device whose trust store cannot reach GitHub assets, use an updated trusted device to download the official APK and metadata, verify the checksum, and transfer the file. Do not use an untrusted mirror or turn off certificate checks.
 
 Google Play App Signing uses its separate identity. A replacement upload certificate has been prepared, but owner submission and Google registration are still required before a new internal-test upload. No Play rollout is implied. TillFlow POS remains unpublished.
+
+## Ordinary updates from 0.7.1 onward
+
+Management 0.8.0/code10 retains the 0.7.1 direct certificate. Install it in place or use the in-app update check. Do not uninstall or clear app data for this ordinary update. The older identity-reset instructions above apply only to direct 0.7.0 and older or a differently signed Play installation.

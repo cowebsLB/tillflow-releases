@@ -2,6 +2,8 @@
 
 ## [0.8.0] - 2026-12-08
 
+- Final 9 December verification confirms the public metadata/snapshot, immutable digest and exact-byte data-retaining upgrade; see the dated verification worklog.
+
 - Published stock-first Management 0.8.0/code10 to the existing direct update channel under immutable tag v0.8.0. Snapshot metadata records the verified APK size/hash.
 - Home prioritizes receiving, counting and product search; Products emphasizes quantities; More retains purchasing/finance/settings. Real local records and existing review/transaction boundaries remain.
 - Same direct certificate as 0.7.1/code9 permits in-place update. Versions through 0.7.0 still follow the documented legacy reset. Google Play upload-key registration remains separate and pending.

@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "packageName": "com.cowebslb.tillflow",
-  "versionCode": 10,
-  "versionName": "0.8.0",
+  "versionCode": 11,
+  "versionName": "0.9.0",
   "minimumSdk": 23,
-  "apkAssetName": "TillFlow-Management-0.8.0.apk",
-  "apkSize": 25670187,
-  "apkSha256": "FD42EFCE1B41F119467FEDA32C8D70F3C4CB272A6E00C9C73EF36E690B6B00A5"
+  "apkAssetName": "TillFlow-Management-0.9.0.apk",
+  "apkSize": 25791916,
+  "apkSha256": "6D595B739B1CF7C036F5DF78907E55109096E74C768C1D95D0E55C9E0E20D840"
 }

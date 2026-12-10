@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.9.0] - 2026-12-10
+
+- Published standalone supplier receiving, reviewed catalog CSV import/export and generated internal codes; repaired optimized barcode startup and camera permission recovery.
+- Updated the metadata snapshot from anonymously verified immutable assets. Management 0.9.0/code 11: 25,791,916 bytes, SHA-256 `6D595B739B1CF7C036F5DF78907E55109096E74C768C1D95D0E55C9E0E20D840`.
+- Direct 0.7.1 onward updates in place; do not uninstall for this ordinary update. Older signing-reset and pending Play registration remain separate.
+- This binary-only repository has no runtime cache or application schema; no cache-version bump applies.
+
+
 ## [0.8.0] - 2026-12-08
 
 - Final 9 December verification confirms the public metadata/snapshot, immutable digest and exact-byte data-retaining upgrade; see the dated verification worklog.

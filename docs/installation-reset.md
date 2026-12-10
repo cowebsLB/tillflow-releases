@@ -15,4 +15,6 @@ Google Play App Signing uses its separate identity. A replacement upload certifi
 
 ## Ordinary updates from 0.7.1 onward
 
-Management 0.8.0/code10 retains the 0.7.1 direct certificate. Install it in place or use the in-app update check. Do not uninstall or clear app data for this ordinary update. The older identity-reset instructions above apply only to direct 0.7.0 and older or a differently signed Play installation.
+Management 0.9.0/code11 retains the 0.7.1 direct certificate. Install it in place or use the in-app update check. Do not uninstall or clear app data for this ordinary update. The older identity-reset instructions above apply only to direct 0.7.0 and older or a differently signed Play installation.
+
+For the scanner repair, install the ordinary update and retry with camera permission granted. Do not clear app data or uninstall. Physical A17 confirmation remains separate from signed emulator checks.

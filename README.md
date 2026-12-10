@@ -5,12 +5,12 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-The 8 December 2026 direct release is
-[Management 0.8.0/code 10](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.8.0).
-The repository metadata snapshot matches its immutable APK. Management now uses
-stock-first Home / Products / More navigation, prominent receiving/count/search
-actions and quantity-first product rows. It retains the direct signing identity
-introduced in 0.7.1 after the old Windows key was lost.
+The 10 December 2026 direct release is
+[Management 0.9.0/code 11](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.9.0).
+The metadata snapshot matches its immutable APK. This update adds standalone
+supplier deliveries, reviewed CSV catalog import/export and internal codes for
+new uncoded products, and repairs optimized barcode-reader startup. The direct
+certificate introduced in 0.7.1 remains unchanged.
 
 **Direct 0.7.1 installs update in place.** Install the newer signed APK or use the
 in-app update check; do not uninstall or clear app data for this update. Existing

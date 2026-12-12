@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.11.0] - 2026-12-12
+
+- Published exact stock/hold explanations and history links, separate written/read-back/restore-tested backup evidence, isolated safe restore tests and owner-controlled in-app reminders. Replacement remains a separate full review/confirmation.
+- Snapshot matches anonymously verified immutable0.11.0/code13 APK:25,946,170bytes, SHA-256 `31072F5C1D66A38EDF36AF955502CAF6D5C6A2D4F1AA119207B8D4E16BA12C60`. Sourcee444f6c; direct signing certificate unchanged. Runtime/resource payloads match the reviewed candidate; only source provenance and signature entries changed after commit.
+- Room16→17 preserves legacy evidence without invented identity/origin; portable backup remains15. Existing stock, drafts, profile and financial boundaries stay intact. Keep pre-upgrade backups; old binaries cannot open the upgraded database.
+- Final219 JVM/45 reports,151 cases on each API23/API36, root lint/both debug builds and19 publisher cases pass. Real retained-data/provider/native proof is recorded in the worklog; no physical-device/spoken-audio/novice-owner claim is inferred.
+- Direct0.7.1 onward updates in place. Legacy signing reset, Play registration and future specialist/practice/staff/POS work remain separate. Binary-only repository has no runtime cache/schema to bump.
+
 ## [0.10.0] - 2026-12-12
 
 - Published main/additional shop setup, a combined Home with owner shortcuts, editable new-only unit suggestions and real-outcome guidance. Business stock/financial boundaries and existing records remain intact.

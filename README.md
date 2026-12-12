@@ -6,15 +6,20 @@ TillFlow Management Android releases. The application source remains private.
 ## Downloading
 
 The12December2026 direct release is
-[Management0.10.0/code12](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.10.0).
-The metadata snapshot matches its anonymously verified immutable APK. Choose a
-main shop type, add other types in Settings and use one combined Home/catalog.
-Reorder shortcuts, review new-product unit suggestions and follow the guide
-based on saved/posted outcomes. Backup verification distinguishes completed
-write/read-back from tested restoration. Existing records stay intact; the
-direct certificate introduced in0.7.1 remains unchanged.
+[Management0.11.0/code13](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.11.0).
+Its metadata snapshot matches the anonymously verified immutable APK.
+Available stock expands into exact on-hand/held quantities and actual history.
+Settings separates written, read-back-verified and safely restore-tested files.
+Safe testing uses temporary storage without replacing the shop; replacement has
+its own full preview/confirmation. Home reminders follow captured-data age,
+with daily/every7days/every30days/off choices. They do not schedule background
+notifications, encryption or automatic cloud backups.
 
-This release uses Room16 and portable backup15. The old0.9 app cannot open the
+Shop setup, one combined Home/catalog, owner shortcuts, new-product unit defaults
+and outcome-based guidance remain available. Existing records and drafts stay
+intact; the direct certificate introduced in0.7.1 remains unchanged.
+
+This release uses Room17 and portable backup15. The old0.10 app cannot open the
 new database: keep a pre-upgrade backup for controlled recovery; an ordinary
 downgrade or uninstall is not a safe rollback. Specialist tools, practice,
 staff controls and POS checkout remain in development.

@@ -1,5 +1,14 @@
 # Changelog
 
+## [0.10.0] - 2026-12-12
+
+- Published main/additional shop setup, a combined Home with owner shortcuts, editable new-only unit suggestions and real-outcome guidance. Business stock/financial boundaries and existing records remain intact.
+- Snapshot matches anonymously verified immutable0.10.0/code12 APK: 25,888,840bytes, SHA-256 `D8483EEAA8498F04536DAC925F403622ABC56BD4455CC8CBA2796B3720BD9133`. Sourcefcbb762; direct certificate unchanged.
+- Room16/backup15 preserve legacy imports. Old0.9 cannot open the new database; retain a pre-upgrade backup for controlled recovery. Verified write/read-back is not a restore drill or cloud backup.
+- Direct0.7.1 onward updates in place; older signing reset and pending Play registration remain separate. Specialist/practice/staff/POS work is unfinished.
+- Binary-only repository has no runtime cache or data schema to bump.
+
+
 ## [0.9.0] - 2026-12-10
 
 - Published standalone supplier receiving, reviewed catalog CSV import/export and generated internal codes; repaired optimized barcode startup and camera permission recovery.

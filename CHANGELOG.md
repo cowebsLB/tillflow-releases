@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.12.0] - 2026-12-14
+
+- Publish explicitly enabled stock removal with durable drafts, exact review/posting, searchable history and linked partial/full corrections. Preserve one catalog/ledger, opt-in enforcement, saved work and physical/financial boundaries.
+- Snapshot matches anonymously verified immutable0.12.0/code14:26,050,082bytes, SHA-256 `2FEAB944486EEE3D6B6DBB295729165BB3E627BD7D92675AE3413209218C69FC`; native source016dbc2, direct certificate unchanged. Executable/resource payloads match the reviewed candidate; only provenance/signature entries differ.
+- Room17→18/portable16 preserve legacy compatibility and include removal/correction records. Keep pre-upgrade backups; old binaries cannot open Room18.
+- Backup summaries/outcomes stay visible/focused after provider return. Final262 JVM/48 reports,184 complete cases on each API23/API36-16KiB, root lint/both apps and19 publisher tests pass; fresh bounded native reviews pass. No physical-device/spoken/novice claim.
+- Binary-only snapshot/docs update; no runtime cache/schema or cacheVersion.ts exists here. Full modular-shop goal remains unfinished.
+
 ## [0.11.0] - 2026-12-12
 
 - Published exact stock/hold explanations and history links, separate written/read-back/restore-tested backup evidence, isolated safe restore tests and owner-controlled in-app reminders. Replacement remains a separate full review/confirmation.

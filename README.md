@@ -5,24 +5,26 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-The12December2026 direct release is
-[Management0.11.0/code13](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.11.0).
+The14December2026 direct release is
+[Management0.12.0/code14](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.12.0).
 Its metadata snapshot matches the anonymously verified immutable APK.
-Available stock expands into exact on-hand/held quantities and actual history.
-Settings separates written, read-back-verified and safely restore-tested files.
-Safe testing uses temporary storage without replacing the shop; replacement has
-its own full preview/confirmation. Home reminders follow captured-data age,
-with daily/every7days/every30days/off choices. They do not schedule background
-notifications, encryption or automatic cloud backups.
 
-Shop setup, one combined Home/catalog, owner shortcuts, new-product unit defaults
-and outcome-based guidance remain available. Existing records and drafts stay
-intact; the direct certificate introduced in0.7.1 remains unchanged.
+Enable Remove stock in Settings → My shop to record goods that physically leave
+the shop. Save a draft, review exact before/after quantities, then post once.
+Search history and use a reasoned linked correction for goods returned or removed
+in error. Turning the tool off preserves drafts, history and corrections.
+These operations create no sale, supplier return, credit or payment.
 
-This release uses Room17 and portable backup15. The old0.10 app cannot open the
-new database: keep a pre-upgrade backup for controlled recovery; an ordinary
-downgrade or uninstall is not a safe rollback. Specialist tools, practice,
-staff controls and POS checkout remain in development.
+One combined Home/catalog, shop setup, shortcuts, stock explanations and backup
+confidence remain available. Safe testing uses temporary storage without replacing
+the shop.0.12 keeps complete backup summaries/outcomes visible after picker return,
+including large English/Arabic text. Reminders do not schedule cloud backups.
+
+This release uses Room18 and portable backup16, preserving older backup formats
+and existing records/drafts. An older binary cannot open the upgraded database:
+keep a pre-upgrade backup; ordinary downgrade/uninstall is not safe rollback.
+The direct certificate introduced in0.7.1 is unchanged. Further specialists,
+isolated practice, staff controls and POS checkout remain unfinished.
 
 **Direct 0.7.1 installs update in place.** Install the newer signed APK or use the
 in-app update check; do not uninstall or clear app data for this update. Existing

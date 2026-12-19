@@ -5,9 +5,14 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-The14December2026 direct release is
-[Management0.12.0/code14](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.12.0).
+The direct release from 19 December2026 is
+[Management0.13.0/code15](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.13.0).
 Its metadata snapshot matches the anonymously verified immutable APK.
+
+More → Practice with sample stock opens a separate sample shop for checking,
+receiving and counting. Saved sample work resumes; the written sample header,
+explicit Exit and confirmed sample reset keep real-shop work separate. Backups,
+restore tests and catalog file exchange are unavailable in practice.
 
 Enable Remove stock in Settings → My shop to record goods that physically leave
 the shop. Save a draft, review exact before/after quantities, then post once.
@@ -20,11 +25,11 @@ confidence remain available. Safe testing uses temporary storage without replaci
 the shop.0.12 keeps complete backup summaries/outcomes visible after picker return,
 including large English/Arabic text. Reminders do not schedule cloud backups.
 
-This release uses Room18 and portable backup16, preserving older backup formats
+This release uses Room19 and portable backup16, preserving older backup formats
 and existing records/drafts. An older binary cannot open the upgraded database:
 keep a pre-upgrade backup; ordinary downgrade/uninstall is not safe rollback.
 The direct certificate introduced in0.7.1 is unchanged. Further specialists,
-isolated practice, staff controls and POS checkout remain unfinished.
+staff controls and POS checkout remain unfinished.
 
 **Direct 0.7.1 installs update in place.** Install the newer signed APK or use the
 in-app update check; do not uninstall or clear app data for this update. Existing

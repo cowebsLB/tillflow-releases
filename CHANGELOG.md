@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.13.0] - 2026-12-19
+
+- Publish separate, resumable sample-stock practice with written sample identity, real stock tasks, explicit exit and confirmed sample-only reset. Real-shop records remain separate; sample file exchange is denied.
+- Snapshot is byte-equal to the verified attached metadata for immutable0.13.0/code15:26,086,985bytes/SHA-256 `56591A16653CEFB0D86FC9DE94A59DE4F433645F3E44C01597035D6F12078F6C`. Native source1303a09, direct certificate unchanged. Reviewed candidate executable/resource/native payloads match; only provenance/signature metadata differs.
+- Room19 adds a local sample marker; real-shop portable backup remains16 with legacy imports. Retain a pre-upgrade backup; an older binary cannot open Room19. Ordinary direct0.7.1+ updates stay in place; older signing reset and pending Play registration remain separate.
+- Native267 JVM/full207 eachAPI23/API36-16KiB and bounded native finish/preservation checks pass at documented scope. Retained legacy signed-camera preview is unverified because of a native emulator media-service crash, separate from data-preserving upgrade checks. No physical-device claim.
+- Binary-only snapshot/docs update; no runtime cache/schema or cacheVersion.ts exists here. Full modular-shop goal and final public installed-byte/site verification remain active.
+
 ## [0.12.0] - 2026-12-14
 
 - Publish explicitly enabled stock removal with durable drafts, exact review/posting, searchable history and linked partial/full corrections. Preserve one catalog/ledger, opt-in enforcement, saved work and physical/financial boundaries.

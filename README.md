@@ -5,9 +5,15 @@ TillFlow Management Android releases. The application source remains private.
 
 ## Downloading
 
-The direct release from 19 December2026 is
-[Management0.13.0/code15](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.13.0).
+The direct release from 20 December2026 is
+[Management0.13.1/code16](https://github.com/cowebsLB/tillflow-releases/releases/tag/v0.13.1).
 Its metadata snapshot matches the anonymously verified immutable APK.
+The APK is26,087,561bytes, SHA-256 `6C53D7734C98E9A5456DA187EFFCBC02D7592ED6E914E60E1A27D01D64C5FDA7`.
+
+Version0.13.1 clarifies English/Arabic app privacy and network notices for the
+existing scanner library. Scans stay on device; Google documents technical
+diagnostics and usage metrics in its [ML Kit privacy notice](https://developers.google.com/ml-kit/terms).
+SDK behavior, permissions, inventory and backup format are unchanged.
 
 More → Practice with sample stock opens a separate sample shop for checking,
 receiving and counting. Saved sample work resumes; the written sample header,

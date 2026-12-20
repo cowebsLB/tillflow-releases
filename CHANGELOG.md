@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.13.1] - 2026-12-20
+
+- Clarify existing Google scanner-library diagnostics in English/Arabic app privacy/network copy; no SDK behavior, permission, business data or backup-format change.
+- Snapshot exactly matches anonymously verified immutable0.13.1/code16 metadata:26,087,561bytes/SHA-256 `6C53D7734C98E9A5456DA187EFFCBC02D7592ED6E914E60E1A27D01D64C5FDA7`, native source453f20d. Reviewed candidate executable/resource/native payloads match; only Git provenance/signature entries differ.
+- Same direct signing identity, Room19 and portable16. Native267 JVM/50reports/lint/both builds, publisher19,207 eachAPI23/API36, scoped signed EN/AR copy and retained candidate warm/cold preservation pass. Exact new public installed-byte/provider and final website checks remain pending.
+- Binary-only metadata/docs update; no runtime cache keys or lib/cacheVersion.ts here. Full modular-shop goal remains active; website publication is batched into one finished release.
+
 ## [0.13.0] - 2026-12-19
 
 - Publish separate, resumable sample-stock practice with written sample identity, real stock tasks, explicit exit and confirmed sample-only reset. Real-shop records remain separate; sample file exchange is denied.
